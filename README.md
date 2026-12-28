@@ -3,9 +3,9 @@
 # 🤖 Introduction to AI & ML
 ### Practical Lab Record · Practicals 1–30
 
-**Avishek Kumar Jain**<br>
-**ERP: RU-25-10048**<br>
-B.Tech CSE (AI/ML) · Rungta University
+**PRATIK KARMAKAR**<br>
+**ERP: RU-25-11000**<br>
+B.Tech CSE (AI/ML) in association with IBM · Rungta University
 
 ![Practicals](https://img.shields.io/badge/Practicals-30-blue)
 ![Prolog](https://img.shields.io/badge/Prolog-1--12-orange)
@@ -79,8 +79,8 @@ pip install pandas scikit-learn   # needed for 25, 26, 27
 python p13_blocks_world.py        # replace with any file name
 ```
 
-<div align="center">
+<!-- <div align="center">
 
 ⭐ **Made by Avishek Kumar Jain · RU-25-10048** ⭐
 
-</div>
+</div> -->
